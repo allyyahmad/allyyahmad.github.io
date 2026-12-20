@@ -1,48 +1,39 @@
 # Ali Ahmad — AI Engineering Portfolio
 
-Personal portfolio showcasing my work in AI/ML engineering,
-Generative AI, agentic systems, and scalable software architecture.
+Personal portfolio showcasing AI/ML engineering, generative AI, agentic systems, retrieval, real-time conversational AI and backend engineering.
 
-**Engineering AI beyond the model.**
+**Live site:** [allyyahmad.github.io](https://allyyahmad.github.io/)
 
-## Live Website
+## Architecture
 
-[allyyahmad.github.io](https://allyyahmad.github.io)
+A responsive, static HTML, CSS and JavaScript site. Project filtering, case study dialogs and contact actions run in the browser; no backend or build step is required.
 
-## Overview
-
-- Interactive project case studies
-- Enterprise AI and graph-based retrieval systems
-- Multi-provider LLM applications and agentic workflows
-- Real-time conversational AI and edge inference
-- Professional experience, technical expertise, and certifications
-
-## Technology Stack
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white)
-
-Built using lightweight, framework-free web technologies,
-with responsive design and client-side interactions.
-
-## Run Locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/allyyahmad/allyyahmad.github.io.git
-cd allyyahmad.github.io
+```text
+index.html    Page content, profile, metadata
+style.css     Responsive site design
+app.js        Project case studies and interactions
+assets/       Optimized images, favicon, public résumé
+robots.txt    Crawler guidance
+sitemap.xml   Site URL for search engines
+.nojekyll     Static GitHub Pages publishing
 ```
 
-Open `index.html` in your browser.
+## Run locally
 
-## Connect
+Open `index.html` directly, or serve the project folder with:
 
-- [LinkedIn](https://www.linkedin.com/in/aliahmad-ai/)
-- [GitHub](https://github.com/allyyahmad)
+```sh
+python -m http.server 8000
+```
 
----
+Open http://localhost:8000.
 
-© 2026 Ali Ahmad
+## GitHub Pages
+
+Place these files in the root of the public `allyyahmad.github.io` repository. Publish from the `main` branch and root directory. No custom build is needed. Verify the URL after deploying.
+
+The public résumé omits phone and confidential client benchmarks; retain sensitive details in a private résumé only. The included Nigraan benchmark refers to its documented project test configuration, not general inference performance.
+
+## Maintenance
+
+Update employment and education when they take effect, maintain credential and project links, and use only material permitted for public sharing. Update the social preview metadata if the canonical URL changes. Submit `sitemap.xml` via Google's Search Console after verifying ownership.
